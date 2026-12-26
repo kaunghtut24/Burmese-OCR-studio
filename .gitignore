@@ -1,0 +1,14 @@
+# Local OCR data, models, results and logs
+data/
+.venv/
+.env
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS / editor noise
+*.log
+.DS_Store
+Thumbs.db

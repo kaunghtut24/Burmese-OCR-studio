@@ -1,0 +1,6 @@
+-r requirements.txt
+numpy>=1.24
+onnxruntime>=1.17
+misaki>=0.7.4
+phonemizer-fork
+espeakng-loader
